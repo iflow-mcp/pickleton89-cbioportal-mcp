@@ -1,5 +1,5 @@
 [project]
-name = "cbioportal-mcp"
+name = "iflow-mcp_pickleton89_cbioportal-mcp"
 version = "0.1.0"
 description = "A high-performance async Model Context Protocol (MCP) server for accessing cBioPortal cancer genomics data"
 authors = [
